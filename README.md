@@ -1,4 +1,4 @@
-# 🛒 Mercado e Armazém da Fazenda
+#  Mercado e Armazém da Fazenda
 
 <p align="center">
   <strong>Qualidade, variedade e praticidade pertinho de você!</strong>
