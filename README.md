@@ -78,9 +78,3 @@ mercado-armazem/
 ├── index.html
 ├── style.css
 ├── script.js
-│
-└── assets/
-    ├── logo.png
-    ├── hero.jpg
-    ├── hortifruti.jpg
-    ├── merce
